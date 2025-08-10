@@ -1,0 +1,375 @@
+/* Global Reset */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* Body */
+
+body {
+    font-family: sans-serif;
+    background: #f9f9f9;
+}
+
+
+/* Main Container */
+
+.main {
+    width: 100%;
+    /* You can add a background image here if you want */
+    /* background: url(pic/bg.jpg) no-repeat center center/cover; */
+    min-height: 100vh;
+    position: relative;
+    padding-bottom: 80px;
+    /* space for footer */
+}
+
+
+/* Navbar */
+
+.navbar {
+    width: 86%;
+    margin: auto;
+    padding: 15px 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.navbar .logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #333;
+    text-decoration: none;
+}
+
+ul {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+}
+
+ul li a {
+    font-size: 16px;
+    font-weight: bold;
+    text-decoration: none;
+    color: darkslategray;
+    transition: 0.4s ease;
+}
+
+ul li a:hover {
+    color: rgb(230, 104, 59);
+}
+
+
+/* Intro container with flex to place info and image side by side */
+
+.intro-container {
+    display: flex;
+    align-items: center;
+    /* vertical alignment */
+    justify-content: space-between;
+    padding: 40px 7%;
+    gap: 40px;
+    flex-wrap: wrap;
+    /* stack on smaller screens */
+}
+
+
+/* Info Section */
+
+.info {
+    flex: 1;
+    min-width: 280px;
+}
+
+.info h1 {
+    font-size: 65px;
+    color: rgb(36, 32, 30);
+}
+
+.info h2 {
+    font-size: 36px;
+    margin-bottom: 10px;
+    color: rgb(36, 32, 30);
+}
+
+.info h3 {
+    font-size: 18px;
+    letter-spacing: 1px;
+    line-height: 24px;
+    margin-top: 15px;
+    color: #444;
+}
+
+.info span {
+    color: rgb(230, 104, 59);
+}
+
+.info a {
+    text-decoration: none;
+    color: #fff;
+    background: rgb(36, 32, 30);
+    margin-top: 26px;
+    padding: 10px 18px;
+    border-radius: 10px;
+    display: inline-block;
+    transition: 0.4s ease;
+}
+
+.info a:hover {
+    background: rgb(59, 174, 209);
+}
+
+
+/* Profile Image */
+
+.image {
+    margin-top: 20px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    align-items: center;
+    display: flex;
+    max-width: 400px;
+}
+
+.image .pf {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+
+/* Social Media Icons */
+
+.icons {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.icons a {
+    text-decoration: none;
+    color: #000;
+    margin: 0 15px;
+}
+
+.icons ion-icon {
+    font-size: 40px;
+    transition: 0.4s ease;
+    vertical-align: middle;
+}
+
+.icons ion-icon:hover {
+    color: rgb(59, 174, 209);
+}
+
+
+/* Skills Section */
+
+.skills-section {
+    padding: 60px 7%;
+    background-color: #fefefe;
+    text-align: center;
+}
+
+.skills-section h2 {
+    font-size: 42px;
+    margin-bottom: 40px;
+    color: rgb(36, 32, 30);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    letter-spacing: 1px;
+}
+
+.skill {
+    margin-bottom: 30px;
+    text-align: left;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.skill span {
+    display: block;
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: rgb(36, 32, 30);
+}
+
+.progress-bar {
+    background-color: #ddd;
+    width: 100%;
+    height: 24px;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: inset 0 0 5px rgba(0, 0, 0, 0.1);
+}
+
+.progress {
+    height: 100%;
+    line-height: 24px;
+    text-align: center;
+    font-size: 14px;
+    color: white;
+    border-radius: 12px;
+    font-weight: bold;
+    transition: width 1s ease;
+}
+
+.progress.html {
+    width: 80%;
+    background-color: #e44d26;
+}
+
+.progress.css {
+    width: 80%;
+    background-color: #264de4;
+}
+
+.progress.js {
+    width: 60%;
+    background-color: #28a745;
+}
+
+
+/* Specific skill colors */
+
+.progress.html {
+    width: 82%;
+    background-color: #f16529;
+}
+
+.progress.css {
+    width: 79%;
+    background-color: #2965f1;
+}
+
+.progress.js {
+    width: 60%;
+    background-color: #f0db4f;
+    color: black;
+}
+
+
+/* Hover effect on skill container */
+
+.skill:hover .progress {
+    transform: scale(1.05);
+    filter: brightness(1.2);
+}
+
+
+/* Optional: Hover effect for entire skill bar */
+
+.skill:hover .progress-bar {
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.3);
+}
+
+.my-works {
+    padding: 60px 20px;
+    background-color: #f9f9f9;
+    text-align: center;
+}
+
+.my-works h2 {
+    font-size: 36px;
+    margin-bottom: 40px;
+    color: #333;
+}
+
+.works-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.work-card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+
+/* project */
+
+.work-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.work-card h3 {
+    margin: 15px 0 10px;
+    font-size: 20px;
+    color: #222;
+}
+
+.work-card p {
+    font-size: 14px;
+    color: #555;
+}
+
+.work-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+}
+
+
+/* Footer */
+
+footer {
+    background-color: #000;
+    color: #fff;
+    text-align: center;
+    padding: 20px 0;
+    position: relative;
+    bottom: -220px;
+    width: 100%;
+}
+
+.foot h2 {
+    padding: 20px;
+    font-size: 36px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.foot-icons {
+    margin-top: 15px;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding-bottom: 30px;
+}
+
+.foot-icons a {
+    font-size: 30px;
+    color: aliceblue;
+    transition: color 0.3s ease;
+}
+
+.foot-icons a:hover {
+    color: rgb(193, 226, 5);
+}
+
+@media (max-width: 768px) {
+    .intro-container {
+        flex-direction: column;
+        align-items: center;
+    }
+    .info,
+    .image {
+        max-width: 100%;
+    }
+    .image {
+        margin-top: 30px;
+    }
+}
